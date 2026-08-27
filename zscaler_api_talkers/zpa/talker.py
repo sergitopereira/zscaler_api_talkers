@@ -44,7 +44,7 @@ class ZpaTalker(object):
                 client_secret=client_secret,
             )
 
-    def _obtain_all_results(self, url: str, url_params: None) -> list:
+    def _obtain_all_results(self, url: str, url_params = None) -> list:
         """
         API response can have multiple pages. This method return the whole response in a list
 
